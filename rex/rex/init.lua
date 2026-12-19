@@ -34,3 +34,6 @@ for base, char in pairs(shifted) do
 end
 
 require("key")
+
+dofile("/run/current-system/sw/share/rex-markdown/markdown.lua")
+rex.bind("shift+cmd+m", "markdown_open")
